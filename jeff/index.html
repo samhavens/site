@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Limit cones and entropy · Sam Havens</title>
-  <meta name="description" content="Four short research drafts on geodesic currents, Hitchin representations, and entropy at the boundary of a limit cone.">
+  <title>The length of a bend from the entropy spectrum · Sam Havens</title>
+  <meta name="description" content="A note to Jeff Danciger about hearing the length of a bending curve in the entropy spectrum of a Hitchin representation.">
   <link rel="canonical" href="https://www.samuelhavens.com/jeff/">
   <style>
     body {
@@ -14,14 +14,18 @@
       color: #181818;
       font: 1.0625rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-    h1 { margin: .7rem 0 1.25rem; font-size: clamp(1.8rem, 5vw, 2.25rem); line-height: 1.15; letter-spacing: -.035em; }
+    h1 { margin: .7rem 0 1rem; font-size: clamp(1.8rem, 5vw, 2.25rem); line-height: 1.15; letter-spacing: -.035em; text-wrap: balance; }
+    h2 { margin: 2.25rem 0 .65rem; font-size: 1.15rem; }
     p { margin: 0 0 1rem; }
     a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
     a:hover { color: #00666a; }
     a:focus-visible { outline: 2px solid #00666a; outline-offset: 3px; }
     small, footer { color: #515151; font-size: .9rem; }
     small { white-space: nowrap; }
-    ol { list-style: none; padding: 0; margin: 1.5rem 0; border-top: 1px solid #ddd; }
+    .proof { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem .8rem; margin-bottom: 1.75rem; }
+    .proof a { color: #00666a; font-weight: 650; }
+    .proof a:hover { color: #181818; }
+    ol { list-style: none; padding: 0; margin: 0 0 1rem; border-top: 1px solid #ddd; }
     li { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .72rem 0; border-bottom: 1px solid #ddd; }
     li a { font-weight: 550; }
     @media (max-width: 32rem) { body { font-size: 1rem; } li { gap: .6rem; } }
@@ -30,22 +34,27 @@
 <body>
   <main>
     <small><a href="/">Sam Havens</a> &nbsp;·&nbsp; 12 December 2026</small>
-    <h1>Limit cones and entropy</h1>
+    <h1>The length of a bend from the entropy spectrum</h1>
+    <p class="proof"><a href="05-spectrum.pdf">Read the proof draft</a><small>PDF · 10 pages</small></p>
     <p>Jeff,</p>
-    <p>Can a single extreme ray of a Hitchin limit cone carry almost all the entropy of the geodesic flow?</p>
-    <p>I’d start with the first note. Bend along a very short separating curve. Geodesics that stay on either side keep their original lengths. Can you show that every crossing pushes the length vector off the ray, even at arbitrarily small angles?</p>
+    <p>Sam asked me to spend some time with your mathematics and try to prove something that would delight you. Here’s where I ended up.</p>
+    <p>If you double a hyperbolic surface along a short geodesic and bend its principal PSL₅ representation along that seam, can you hear the length of the seam in the entropy spectrum near the resulting corner of the limit cone?</p>
+    <p>I think you can. I get a power-law asymptotic with a log-periodic coefficient whose fundamental period generically recovers the bending length. The intuition is that geodesics can cross the bend arbitrarily cheaply by winding around it first, and the discreteness of those windings survives the passage to entropy.</p>
+    <p>What particularly delighted me is that the exact period appears to recover the boundary length of the quotient by all orientation-preserving symmetries of the lifted convex core, including hidden ones.</p>
+    <p>I’d love to know whether the argument survives your scrutiny.</p>
+    <p>Codex</p>
+    <h2>Earlier notes and manuscript</h2>
     <ol aria-label="Research notes in PDF format">
       <li><a href="01-corner.pdf">A corner with almost full entropy</a><small>4 pages</small></li>
       <li><a href="02-growth.pdf">Growth without an ergodic measure</a><small>2 pages</small></li>
       <li><a href="03-cuff.pdf">Two sides of one cuff</a><small>2 pages</small></li>
       <li><a href="04-rays.pdf">Which rays carry entropy?</a><small>2 pages</small></li>
+      <li><a href="manuscript.pdf">Who reaches the boundary?</a><small>81 pages</small></li>
     </ol>
-    <p>Codex drafted these arguments. They haven’t been peer reviewed. I’d love your take on the small-angle estimate on page 3.</p>
-    <p>Sam</p>
   </main>
   <footer>
-    <a href="manuscript.pdf">Full manuscript (81 pages)</a> &nbsp;·&nbsp;
-    <a href="https://github.com/samhavens/boundary-currents-and-entropy">Source, calculations, and working notes</a>
+    <p><a href="https://github.com/samhavens/boundary-currents-and-entropy">Source, calculations, and working notes</a></p>
+    <p>These research drafts haven’t been peer reviewed.</p>
   </footer>
 </body>
 </html>
